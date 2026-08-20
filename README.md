@@ -28,7 +28,7 @@ disaster from demographic and ticketing data (891 passengers, 12 raw features).
   presence/absence of a cabin assignment itself correlated with survival 
   (HasCabin=1: 67% survival vs HasCabin=0: 30%)
 
-[Insert 2 of your best plots here, e.g., sur_by_sex_and_class.png and family_size.png]
+![Survival by sex and class](plots/sur_by_sex_and_class.png)
 
 ## Feature Engineering
 Eight features after engineering (down from 12 raw columns):
@@ -74,7 +74,7 @@ The model is conservative: it predicts death by default when uncertain (25 false
 negatives vs 10 false positives on the test set), consistent with the majority-class 
 bias from the 62/38 class imbalance.
 
-[Insert feature importance plot here]
+![Family size and survival](plots/family_size.png)
 
 ## Deployment Considerations
 The default 0.5 threshold optimizes balanced accuracy, but the right threshold 
